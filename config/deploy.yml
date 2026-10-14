@@ -18,7 +18,7 @@ ssh:
 
 builder:
   # Build on the server (same as umami-deploy) — native amd64, no emulation on the Mac.
-  remote: ssh://hampton@178.156.220.157
+  remote: ssh://hampton@spader
   arch: amd64
   args:
     # Vite bakes these into the bundle at build time. They are public values, not secrets.
