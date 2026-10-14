@@ -17,7 +17,7 @@ ssh:
   user: hampton
 
 builder:
-  # Build on the server (same as umami-deploy) — native amd64, no emulation on the Mac.
+  # Build on spader (native amd64 on the tailnet), not on the production host or the Mac.
   remote: ssh://hampton@spader
   arch: amd64
   args:
