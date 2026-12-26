@@ -4,9 +4,9 @@ service: cs-lab
 image: hamptonlc/cs-lab
 
 registry:
-  username: hamptonlc
-  password:
-    - KAMAL_REGISTRY_PASSWORD
+  # Kamal runs this registry in Docker on the deploying machine and passes images
+  # over SSH, so app images never leave our machines. (5555 is taken on spader.)
+  server: localhost:5556
 
 servers:
   web:
